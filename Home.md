@@ -1,3 +1,3 @@
 UI / CQRS / Azure Function App / Robust Brokering
 
-<video src="https://www.youtube.com/embed/O2Q35mUsIB8" width="320" height="200" controls preload></video>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/O2Q35mUsIB8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
